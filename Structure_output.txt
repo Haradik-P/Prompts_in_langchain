@@ -1,0 +1,20 @@
+Agent want a Tools 
+
+# Structue_output
+    1. Structue_output  =  is a powerful tech which store data in format struture 
+    {Use case=[Data Extraction , API buliding, Agents]}
+    2. Unstructue_output = 
+
+1. Structue_output = 
+            in Structue_output we can specify the data in 3 format 
+            1. Typed Dict -
+            2. pydantic -  data valiation and data parsing lib in python , it ensure that the data you work with is correct , strutured and type-safe
+            3. json_Schema - 
+    1. Typed Dict:-
+             - It is way to define a Dict in python Where you specify what keys and values should exit 
+             - it ensure that your dict follows specify struture
+
+why use :
+        it tell python what keys are required and what types of values they should have
+
+### Annotated                      
